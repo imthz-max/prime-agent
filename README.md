@@ -28,6 +28,8 @@ Prime Agent: A Self-Improving RLM Agent
   </a>
 </p>
 
+This repository is the `imthz-max` copy of [Prime Intellect’s Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent). The badges above show upstream builds. See [Actions in this repository](https://github.com/imthz-max/prime-agent/actions) for local workflow runs.
+
 Prime Agent is an open-source coding and research agent for general and long-running work. It is designed around two core abstractions:
 
 - The **[Recursive Language Model (RLM)](https://www.primeintellect.ai/blog/rlm)** treats context as variables (*prompt-as-a-variable*) and tools like recursive subagents as function calls (*programmatic tool /sub-agent calling*) inside a persistent REPL.
